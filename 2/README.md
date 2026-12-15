@@ -110,19 +110,19 @@ Mina Edison’s instructions to Samuel Insull reveal how domestic management at 
 
 > And to Mary the cook I would like to have you give her this bill of fare—
 
-Stuffed Duck  
-Baked sweet potato  
-Lima Beans  
-Lettuce Tomatoes with salad dressing  
-Ice tea if a warm day, coffee & cold
+> Stuffed Duck  
+> Baked sweet potato  
+> Lima Beans  
+> Lettuce Tomatoes with salad dressing  
+> Ice tea if a warm day, coffee & cold
 
-Charlotte Russe & fruit
+> Charlotte Russe & fruit
 
-I hope that you have been well treated while at Glenmont.
+> I hope that you have been well treated while at Glenmont.
 
-Thanking you for your kind service, I am yours sincerely,
+> Thanking you for your kind service, I am yours sincerely,
 
-Mina A. Edison
+> Mina A. Edison
 
 *About this document: Letter from Mina A. Edison to Samuel Insull dated August 30, 1886, discussing dinner preparations at Glenmont and asking Insull to relay instructions to Lena, the upstairs girl, and Mary, the cook. Thomas A. Edison Papers Digital Edition, Rutgers University. Document ID: D8614M.*
 
