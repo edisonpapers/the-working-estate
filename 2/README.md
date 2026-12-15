@@ -18,13 +18,13 @@ This section examines Glenmont as a working household. Its rooms, staircases, se
 
 ## Sections {.cards}
 
-### “Back of the House”: Domestic Work and Navigating the Estate
+### “Back of the House”: Domestic Work and Navigating the Estate. 
 
 ![Glenmont, interior, first floor, Servant's Hall and staircase.](https://npgallery.nps.gov/EDIS/GetAsset/50cbb47432da45e392d9dcfee8ee37d4/proxymdres.jpg)
 
 The service hall, back staircase, kitchen, pantry, and servants’ dining room shaped how domestic workers navigated the house while supporting the household’s daily routines.
 
-*Add link to jump to Back of the House Section*
+*[Learn more](#BackOfTheHouse)*
 
 ### Maintaining the Second Floor
 
@@ -51,7 +51,8 @@ Laundry work connected the household’s service spaces to the repeated labor of
 *Add link to jump to Laundry Section*
 
 
-## “Back of the House”: Domestic Work and Navigating the Glenmont Estate
+## <a id="BackOfTheHouse">“Back of the House”: Domestic Work and Navigating the Estate.</a> 
+
 
 .ve-media https://edisondigital.rutgers.edu/iiif/2/570365 width=80% right caption="Glenmont, interior, first floor"
 
