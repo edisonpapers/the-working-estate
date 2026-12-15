@@ -328,8 +328,6 @@ Lena’s work placed her in close contact with the Edison children, Mina Edison 
 
 [Source: NPGallery, “Glenmont, interior, second floor, Family Living Room, living and sitting room, facing windows.”](https://npgallery.nps.gov/EDIS/AssetDetail/d575674a-e559-458d-9bd0-79cc8f47d5c9)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/2/B037ABJ2 width=80% left
-
 Child care and personal service gave workers like Lena unusual access to the family’s private spaces. Her work did not remain confined to the nursery. It extended into bedrooms, sitting rooms, clothing, drawers, and personal belongings. A brief 1896 letter from Thomas Edison to Mina Edison captures this intimacy almost casually. Writing to Mina, Edison mentions cleaning out drawers where Lena had placed things taken from his pockets. The reference is small, but revealing: Lena’s work brought her into contact with the family’s everyday objects and routines, including the handling of garments and personal effects.
 
 *Thomas Alva Edison to Mina Miller Edison, 1896. Thomas A. Edison Papers Digital Edition, Rutgers University. Document ID: B037ABJ2. Edison’s reference to Lena placing items from his pockets into drawers offers a small glimpse into the personal access required by domestic service inside the Edison household.*
@@ -339,6 +337,8 @@ Child care and personal service gave workers like Lena unusual access to the fam
 ###
 
 #### Transcription
+
+.ve-media https://edisondigital.rutgers.edu/iiif/2/B037ABJ2 width=80% right
 
 > I have been enjoying myself cleaning out the drawers where Lena deposits things taken from my pockets. I came across the living pictures enclosed which Sister June Marvin will enjoy if she can see the point.
 
