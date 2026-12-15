@@ -13,18 +13,17 @@ The third floor at Glenmont was where many live-in domestic workers slept, store
 
 Yet rest at Glenmont was never fully separate from work. Domestic workers lived inside the same house they served, and the architecture of the third floor kept them close to the household’s needs. The annunciator system and signal bells made this especially clear. Even in their rooms, staff could be summoned by bells from other parts of the house. Rest was possible, but it remained conditional.
 
-## Servants’ Rooms
-{: .cards}
+## Servants’ Rooms {.cards}
 
 ### Servant’s Room #3
 
-![Drawing of Glenmont’s Servant’s Room #3, Room 308, showing a narrow furnished bedroom with a bed, rocking chair, dresser, washstand, rug, radiator, window, and framed wall pictures.](images/servants-room-3-drawing-glenmont.png)
+![Drawing of Glenmont’s Servant’s Room #3, Room 308, showing a narrow furnished bedroom with a bed, rocking chair, dresser, washstand, rug, radiator, window, and framed wall pictures.](https://edison.rutgers.edu/images/exhibits/working-estate/servants-room-3-drawing-glenmont.png)
 
 *Room 308, Servant’s Room #3. Drawing of a third-floor servant’s bedroom at Glenmont. From *The House at Glenmont, Volume II: Furnishing Plan*. Image credit: National Park Service, Thomas Edison National Historical Park.*
 
 ### Servant’s Room #2
 
-![Drawing of Glenmont’s Servant’s Room #2, Room 307, showing a furnished bedroom with a bed, dresser, chair, round table, rug, radiator, washstand, window, and door to the hall.](images/servants-room-2-drawing-glenmont.png)
+![Drawing of Glenmont’s Servant’s Room #2, Room 307, showing a furnished bedroom with a bed, dresser, chair, round table, rug, radiator, washstand, window, and door to the hall.](https://edison.rutgers.edu/images/exhibits/working-estate/servants-room-2-drawing-glenmont.png)
 
 *Room 307, Servant’s Room #2. Drawing of a third-floor servant’s bedroom at Glenmont. From *The House at Glenmont, Volume II: Furnishing Plan*. Image credit: National Park Service, Thomas Edison National Historical Park.*
 
