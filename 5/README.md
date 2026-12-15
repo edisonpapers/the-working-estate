@@ -42,7 +42,7 @@ But the third floor was not outside the labor system. Glenmont’s annunciator s
 
 [Source: NPGallery, “Glenmont, interior, third floor, hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/b42e13e3-5b13-4953-94a1-13671e8e0b31)
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg width=80% .left caption="Glenmont, interior, third floor, bedroom, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg width=80% left caption="Glenmont, interior, third floor, bedroom, October 21, 1960."
 
 These rooms complicate any simple story about servant life at Glenmont. They were not neglected spaces. The furnishings suggest that live-in workers had access to clean, heated, and usable accommodations. At the same time, the location of these rooms inside the working house meant that privacy was limited. A servant could rest, but not fully leave work behind. The bell could always ring.
 
