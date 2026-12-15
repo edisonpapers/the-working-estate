@@ -107,8 +107,7 @@ Bogue’s presence helps show that household labor and household intimacy did no
 
 [Source: NPGallery, “Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, his wife Idabelle Smith Firestone, and others at the Firestones’ estate.”](https://npgallery.nps.gov/EDIS/AssetDetail/16334da3-4bc3-4dda-b8db-d9ab45ce01c5)
 
-### Lucy Bogue’s Bedroom
-{: .cards}
+### Lucy Bogue’s Bedroom ## {.cards}
 
 #### Lucy Bogue’s Bedroom, View One
 
