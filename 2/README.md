@@ -24,7 +24,7 @@ This section examines Glenmont as a working household. Its rooms, staircases, se
 
 The service hall, back staircase, kitchen, pantry, and servants’ dining room shaped how domestic workers navigated the house while supporting the household’s daily routines.
 
-*[Learn more](#2/BackOfTheHouse)*
+*[Learn more](2/#BackOfTheHouse)*
 
 ### Maintaining the Second Floor
 
