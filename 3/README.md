@@ -107,8 +107,8 @@ This is a post script to Ted’s letter to give you a picture of the housekeepin
 
 #### Housekeeping While Mina Was Away
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570414 left width=80%
-.ve-media https://edisondigital.rutgers.edu/iiif/570416 right width=80%
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/west-room-drawing-glenmont.png left width=80%
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/north-room-drawing-glenmont.png right width=80%
 
 When Thomas and Mina Edison spent the winter at Seminole Lodge in Fort Myers, Florida, Glenmont still required regular maintenance. Close family members sometimes stayed in the house during their absence, including their son Theodore Edison and daughter-in-law Ann Osterhout Edison. Ann’s February 1927 letter to Mina offers a useful glimpse into this arrangement. Writing from Llewellyn Park, Ann described “the housekeeping end” of things: which second-floor rooms were open or closed, where weekend guests were sleeping, who was making beds, who was mending, and how staff work continued despite snow and difficult travel through the Park.
 
@@ -133,7 +133,7 @@ The butler occupied a distinct position within Glenmont’s labor hierarchy. Unl
 
 Census records trace the continuity of this role across decades. In 1905, William Minor, a twenty-five-year-old Virginia-born butler, served the Edison household. That same year, Michael Flaherty, a naturalized Irish immigrant, worked as assistant butler. By 1910, Waldo Schaar, a German-born immigrant listed as an alien, had assumed the position. In 1940, Henry Horsey, born in England and employed full-time for fifty-two weeks of the year, earned $1,300 serving Mina Edison as butler. Though individuals changed, the role endured.
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570418 right width=80% caption="Glenmont, interior, first floor, Dining Room"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b1e01c9c58ca4832829dfbea67565d83/proxyhires.jpg right width=80% caption="Glenmont, interior, first floor, Dining Room"
 
 Entertaining at Glenmont did not rely solely on the resident staff. Index cards in Mina Edison’s desk listed “outside special help”—women available for temporary service during larger events. Among them was Hulda H. Johnson of 32 North Clinton Street in East Orange. Her availability was carefully noted: engaged all day on Mondays and Thursdays, available from 9 to 3:30 on Tuesdays and Fridays, Saturdays reserved for her own household, and Sundays open.
 
@@ -143,7 +143,7 @@ These schedules reveal a broader labor network sustaining elite hospitality. Whe
 
 [Source: NPGallery, “Glenmont, interior, first floor, Dining Room, plates and silverware stacked on table on the occasion of the wedding of Grace Miller, sister of Mina Edison.”](https://npgallery.nps.gov/EDIS/AssetDetail/b1e01c9c-58ca-4832-829d-fbea67565d83)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570420 left width=80%
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/3e8ae550858040cf93a039b4760151a6/proxyhires.jpg left width=80%
 
 The elegance of a formal dinner required more than preparation; it required elasticity. Labor scaled with visibility. The more the house performed, the more unseen workers moved through its rooms.
 
@@ -169,7 +169,7 @@ Source: Barbara A. Yocum, [*The House at Glenmont: Historic Structure Report, Vo
 
 ### Welcoming Guests
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570422 right width=80% caption="Room 103, Reception Hall and Main Stairway"
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/reception-hall-main-stairway-drawing.png right width=80% caption="Room 103, Reception Hall and Main Stairway"
 
 Visitors entering Glenmont first encountered the reception hall, one of the house’s most important public-facing spaces. This room helped set the tone for the visit. It was where guests crossed from the outside world into the Edison family’s domestic and social life.
 
@@ -183,7 +183,7 @@ Before guests arrived, domestic workers also prepared the room itself. Fires mig
 
 [Source: National Park Service, *The House at Glenmont, Volume II: Furnishing Plan*](https://npshistory.com/publications/edis/hfr-glenmont-v2.pdf)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570424 left width=80% caption="Glenmont, exterior, driveway to front entrance, August 28, 1947."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/fd97c6543ceb488f97502d298461c595/proxyhires.jpg left width=80% caption="Glenmont, exterior, driveway to front entrance, August 28, 1947."
 
 Social life at Glenmont reflected Mina Edison’s active role as hostess and cultural organizer, even though Thomas Edison himself disliked formal dinners. Mina regularly entertained a wide range of notable guests, including Helen Keller, Maria Montessori, Orville Wright, Charles and Anne Lindbergh, Henry Ford, and George Eastman. Gatherings at Glenmont included dinner parties, musicales, and celebrations connected to laboratory visits. For Mina, music was central to domestic life; in a 1929 talk she described it as “the very soul of recreation in the home.” Major holidays such as Christmas and the Fourth of July were especially important occasions.
 
@@ -194,7 +194,7 @@ Social life at Glenmont reflected Mina Edison’s active role as hostess and cul
 ###
 #### The Reception Hall
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570426 right width=80% caption="Figure 26. Reception Hall, looking southwest, 1891."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/reception-hall-decorator-1891.png right width=80% caption="Figure 26. Reception Hall, looking southwest, 1891."
 
 The Reception Hall and Reception Room functioned less as rooms of occasional gathering than as continuous sites of display. Layered Middle Eastern rugs, carved oak furniture, silk velvet hangings, framed paintings, ceramics, and polished metal objects created a dense visual field that appeared static and effortless. Comparable museum objects, such as [nineteenth-century decorative textiles in the Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/19995), [woven or ornamental furnishing materials](https://www.metmuseum.org/art/collection/search/770928), and [decorative domestic objects in the Carnegie Museum of Art collection](https://collection.carnegieart.org/objects/4944b92e-13b3-479b-a085-229a21d4aae9), help show the kinds of delicate surfaces and display objects that required careful handling in elite interiors.
 
@@ -204,7 +204,7 @@ Yet this apparent stillness depended on daily intervention. Dust settled quickly
 
 [Source: National Park Service, *The House at Glenmont, Volume II: Furnishing Plan*](https://npshistory.com/publications/edis/hfr-glenmont-v2.pdf)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570428 left width=80% caption="Glenmont, interior, first floor, foyer and stairway"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/1dc3ccb9309846c29add41d6d62e148f/proxyhires.jpg left width=80% caption="Glenmont, interior, first floor, foyer and stairway"
 
 The reception hall organized movement through the house. From this space, guests could be directed toward the dining room, drawing room, reception room, library, or main stairway. Its arrangement made hospitality appear natural, but the room’s order depended on repeated acts of maintenance: rugs aligned, furniture positioned, portieres arranged, and decorative objects kept clean and stable. In this sense, the reception hall was both a social threshold and a working space.
 
@@ -212,7 +212,7 @@ The reception hall organized movement through the house. From this space, guests
 
 [Source: NPGallery, “Glenmont, interior, first floor, foyer and stairway, dining room in distance.”](https://npgallery.nps.gov/EDIS/AssetDetail/1dc3ccb9-3098-46c2-9add-41d6d62e148f)  
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570430 right width=80% caption="Glenmont, interior, first floor, reception hall and stairway"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/5d04f116771646fab297a1f5489a8a88/proxyhires.jpg right width=80% caption="Glenmont, interior, first floor, reception hall and stairway"
 
 *About the image: Interior view of Glenmont’s first-floor reception hall and stairway, showing formal furnishings, rugs, woodwork, and circulation into the public rooms. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
@@ -220,7 +220,7 @@ The reception hall organized movement through the house. From this space, guests
 
 #### Signing the Guest Book
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570432 right width=80% caption="Glenmont, interior, first floor, Foyer/Entrance Hall, October 21, 1960"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/06b2f865f6ef41b69a42e43de52eefc4/proxyhires.jpg right width=80% caption="Glenmont, interior, first floor, Foyer/Entrance Hall, October 21, 1960"
 
 Guests entering Glenmont passed first through the public spaces of arrival: the entrance hall, reception hall, and nearby rooms where visitors could be received, seated, or directed farther into the house. Signing a guest book, presenting a card, removing coats, or waiting to be announced were small acts, but they depended on a system of household service. A butler, waitress, or parlor maid could help manage these transitions, depending on the period and staffing.
 
@@ -228,7 +228,7 @@ Guests entering Glenmont passed first through the public spaces of arrival: the 
 
 [Source: NPGallery, “Glenmont, interior, first floor, Foyer/Entrance Hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/06b2f865-f6ef-41b6-9a42-e43de52eefc4)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570434 left width=80% caption="Glenmont, interior, first floor, Pedder Library, facing west, October 21, 1960"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/a6dbc183e0a8405eb038bec7e5bba711/proxyhires.jpg left width=80% caption="Glenmont, interior, first floor, Pedder Library, facing west, October 21, 1960"
 
 The library offered one possible setting for more controlled forms of welcome: conversation, waiting, reading, signing in, or being received by family members. Its dense furnishings, bookshelves, rugs, upholstered chairs, framed pictures, lamps, and fireplace required steady maintenance. A room like this had to look settled rather than newly arranged. Its comfort depended on preparation that was meant to disappear.
 
@@ -244,7 +244,7 @@ As parlor maid, Jennie’s work would have centered on the rooms where guests fo
 
 #### From Reception to Drawing Room
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570438 right width=80% caption="Interior view of Glenmont’s first-floor foyer and entrance hall fireplace"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/bc0e7ba30c654f8da0636191d5693ee8/proxyhires.jpg right width=80% caption="Interior view of Glenmont’s first-floor foyer and entrance hall fireplace"
 
 From the entrance hall, visitors could be guided into the reception and drawing rooms, spaces designed for sociability, display, and controlled movement. Portieres helped shape this movement. They framed doorways, softened sound, and allowed rooms to be partly opened or partly screened depending on the occasion. For unfamiliar visitors, these fabric boundaries helped protect family privacy while still allowing Glenmont to function as a place of welcome.
 
@@ -252,7 +252,7 @@ From the entrance hall, visitors could be guided into the reception and drawing 
 
 [Source: NPGallery, “Glenmont, interior, first floor, foyer, entrance hall, fireplace.”](https://npgallery.nps.gov/EDIS/AssetDetail/bc0e7ba3-0c65-4f8d-a063-6191d5693ee8)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570440 left width=80% caption="Glenmont, interior, first floor, Drawing Room"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/ba63dcb8a7c8444d9021eb45c1b54fdf/proxyhires.jpg left width=80% caption="Glenmont, interior, first floor, Drawing Room"
 
 The drawing room was one of Glenmont’s most formal social rooms. Here, furniture arrangement, lighting, textiles, rugs, and decorative objects helped create a setting for conversation, music, tea, or receiving guests. A parlor maid’s work in such a room was careful and repetitive. She did not simply clean; she preserved an appearance of ease.
 
@@ -262,7 +262,7 @@ The drawing room was one of Glenmont’s most formal social rooms. Here, furnitu
 
 #### Organized Visiting and Women’s Social Networks
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570442 right width=80% caption="Mina Edison with Daughters of the American Revolution, Essex chapter"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/a67fb7a322b042a79b4e3d2d906de843/original.jpg right width=80% caption="Mina Edison with Daughters of the American Revolution, Essex chapter"
 
 This photograph shows Glenmont as a space for organized women’s sociability as well as family hospitality. Visits by groups such as the Daughters of the American Revolution required preparation beyond ordinary housekeeping. Chairs might be arranged, rooms aired, flowers refreshed, tea or light refreshments prepared, and public rooms kept ready for guests to move through them. Jennie Evenson’s work as parlor maid helps us imagine the labor behind this kind of occasion: the quiet work of making a formal room appear naturally ready for social life.
 
@@ -272,7 +272,7 @@ This photograph shows Glenmont as a space for organized women’s sociability as
 
 #### The Drawing Room and Conservatory
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570446 left width=80% caption="Glenmont, interior, first floor, Conservatory, October 21, 1960"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/e31507ab305a456ab61b2817830f7076/proxyhires.jpg left width=80% caption="Glenmont, interior, first floor, Conservatory, October 21, 1960"
 
 The drawing room connected to the conservatory, extending the social route through Glenmont into a space associated with plants, display, light, and refinement. The conservatory was beautiful, but it was also labor-intensive. Plants required watering, cleaning, pruning, arranging, and seasonal care. When guests moved from the drawing room into the conservatory, they entered another kind of prepared space—one where household display depended on both indoor service and the broader work of gardeners and estate staff.
 
@@ -280,7 +280,7 @@ The drawing room connected to the conservatory, extending the social route throu
 
 [Source: NPGallery, “Glenmont, interior, first floor, Conservatory.”](https://npgallery.nps.gov/EDIS/AssetDetail/e31507ab-305a-456a-b61b-2817830f7076)
 
-.ve-media https://edisondigital.rutgers.edu/iiif/570444 right width=80% caption="Portrait of Mina Edison, seated in the Conservatory at Glenmont"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/2429bd7f08364833a083e570482f5358/proxymdres.jpg right width=80% caption="Portrait of Mina Edison, seated in the Conservatory at Glenmont"
 
 For Mina Edison, these rooms were not simply decorative. They were part of the social environment she managed as hostess and home executive. Guests could be welcomed, seated, entertained, and guided through a sequence of rooms that made Glenmont feel refined and orderly. That order depended on staff members like Jennie Evenson, whose public-room labor helped transform architecture and furnishings into hospitality.
 
