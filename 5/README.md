@@ -31,7 +31,8 @@ Yet rest at Glenmont was never fully separate from work. Domestic workers lived 
 ## Living Where You Work
 {: .wrap}
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg width=80% right Caption="Glenmont, interior, third floor, hall, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg width=80% right Capt
+ion="Glenmont, interior, third floor, hall, October 21, 1960."
 
 The third floor offered domestic workers a degree of separation from the public rooms of Glenmont. Unlike the kitchen, laundry, pantry, or dining room, these spaces were not primarily designed for production or display. They offered a place to sleep, sit, dress, keep personal belongings, and withdraw from the more visible work of the house.
 
@@ -41,7 +42,7 @@ But the third floor was not outside the labor system. Glenmont’s annunciator s
 
 [Source: NPGallery, “Glenmont, interior, third floor, hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/b42e13e3-5b13-4953-94a1-13671e8e0b31)
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg width=80% .left caption="Glenmont, interior, third floor, bedroom, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg width=80% .left caption="Glenmont, interior, third floor, bedroom, October 21, 1960."
 
 These rooms complicate any simple story about servant life at Glenmont. They were not neglected spaces. The furnishings suggest that live-in workers had access to clean, heated, and usable accommodations. At the same time, the location of these rooms inside the working house meant that privacy was limited. A servant could rest, but not fully leave work behind. The bell could always ring.
 
@@ -55,7 +56,7 @@ The third floor was therefore both refuge and workplace. It gave domestic worker
 
 ### Bathrooms, Cleanliness, and the Working Environment
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/bf0955feba514eccbe1ad1281a7da76b/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, bathroom off hall, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/bf0955feba514eccbe1ad1281a7da76b/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, bathroom off hall, October 21, 1960."
 
 Bathrooms at Glenmont were signs of comfort, hygiene, and modern domestic life, but they were also working spaces. Sinks, tubs, mirrors, floors, towels, and fixtures required repeated attention. For staff living and working in the house, access to bathrooms was part of the material environment of domestic service. These rooms suggest a household that provided clean, functional accommodations, even as employees remained within the daily demands of service.
 
@@ -63,7 +64,7 @@ Bathrooms at Glenmont were signs of comfort, hygiene, and modern domestic life, 
 
 [Source: NPGallery, “Glenmont, interior, second floor, bathroom off hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/bf0955fe-ba51-4ecc-be1a-d1281a7da76b)
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/f811d19e072743bfa73ffd3fcc237d0b/proxyhires.jpg width=80% left caption="Glenmont, interior, third floor, bathroom basin, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/f811d19e072743bfa73ffd3fcc237d0b/proxyhires.jpg width=80% left caption="Glenmont, interior, third floor, bathroom basin, October 21, 1960."
 
 Cleanliness was also a learned practice. Domestic service required knowledge of how to sweep, scrub, dust, wash, polish, and keep rooms sanitary. A comparative photograph from The Henry Ford, [“Industrial School, Girls Sweeping and Reading a Lesson, 1890–1915”](https://www.thehenryford.org/collections/explore/artifact/385313?AssetId=THF38042), shows how domestic skills could be taught as formal training. While this image is not connected to Glenmont, it helps contextualize the kinds of practical knowledge expected of women and girls entering household labor.
 
@@ -91,7 +92,7 @@ The letter also shows the importance of long-term staff. Lena, Henry, and Bessie
 
 ## Lucy Bogue: Companion, Teacher, and Trusted Household Presence
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/48f5a261bf034cab9360ac5d61152543/proxymdres.jpg width=80% right aption="Theodore Edison as a boy playing the piano in the Den at Glenmont."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/48f5a261bf034cab9360ac5d61152543/proxymdres.jpg width=80% right aption="Theodore Edison as a boy playing the piano in the Den at Glenmont."
 
 Lucy Bogue occupied an unusual position in the Edison household. She first entered the family’s orbit as a music teacher for the Edison children, but over time became a trusted companion, family associate, and source of emotional support for Mina Edison. She was not a domestic worker in the same sense as a cook, chambermaid, laundress, or parlor maid. Yet she lived close to the household’s rhythms, traveled with the family, helped with children, and remained part of Mina’s intimate circle for decades.
 
@@ -99,7 +100,7 @@ Lucy Bogue occupied an unusual position in the Edison household. She first enter
 
 [Source: NPGallery, “Theodore Edison as a boy playing the piano in Den at Glenmont, Miss Lucy Bogue at his side.”](https://npgallery.nps.gov/EDIS/AssetDetail/48f5a261-bf03-4cab-9360-ac5d61152543)
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/16334da34bc34ddab8dbd9ab45ce01c5/proxymdres.jpg width=80% left caption="Thomas Edison, Mina Edison, and Lucy Bogue at the Firestones' estate, 1931."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/16334da34bc34ddab8dbd9ab45ce01c5/proxymdres.jpg width=80% left caption="Thomas Edison, Mina Edison, and Lucy Bogue at the Firestones' estate, 1931."
 
 Bogue’s presence helps show that household labor and household intimacy did not always fit neatly into job categories. Companions, teachers, secretaries, and trusted family associates could perform forms of care, supervision, emotional labor, and memory work that overlapped with domestic service while carrying a different social status. In the Edison household, Bogue appears as someone both inside and slightly apart from the servant hierarchy.
 
@@ -151,13 +152,13 @@ The contrast between Bogue and Lena reveals hierarchy within intimacy. Long serv
 
 ## Break Time
 
-default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Second-floor plan of Glenmont, 1963."
+.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Second-floor plan of Glenmont, 1963."
 
 *About the image: Color-coded floor plan of Glenmont showing family rooms, service spaces, bathrooms, halls, and stair circulation." Room labels added by Melissa Benbow Flowers, 2026. Rooms color coded by Michael Faist, 2026. From Barbara A. Yocum, The House at Glenmont: Historic Structure Report, Edison National Historic Site, West Orange, New Jersey, Volume I (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 484.*
 
 ### The Servants’ Dining Room
 
-default:https%3A//edison.digital.edu/images/exhibits/working-estate/servants-dining-room-drawing-glenmont.png width=80% right caption="Room 105, Servants’ Dining Room."
+.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/servants-dining-room-drawing-glenmont.png width=80% right caption="Room 105, Servants’ Dining Room."
 
 The dining room for domestic workers had many names over the six decades that Mina Edison managed the home. It was called the “Servants’ Hall” by *American Architect and Building News* in 1881. In an 1886 inventory, it was described as the “Servants’ Dining Room,” and painting estimates from 1905–1907 continued to use that name. From the early 1900s through 1931, appraisals shifted to “Help’s Dining Room,” “Helps’ Dining Room,” and finally “Service Dining Room.” These changing names suggest how language and social perceptions of service labor evolved over time, especially during transitions in household management and ownership.
 
@@ -193,7 +194,7 @@ This expectation connected comfort to discipline. Clean rooms, orderly furnishin
 
 [Source: Thomas A. Edison Papers Digital Edition, Document FI001ACM](https://edisondigital.rutgers.edu/document/FI001ACM)
 
-default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b2eee9d4a0dc4983ac1bd2731fd93f6f/proxyhires.jpg width=80% right caption="Glenmont, interior, first floor, Servant’s Dining Room, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b2eee9d4a0dc4983ac1bd2731fd93f6f/proxyhires.jpg width=80% right caption="Glenmont, interior, first floor, Servant’s Dining Room, October 21, 1960."
 
 *About the image: Interior view of Glenmont’s first-floor Servant’s Dining Room. The servants’ dining room functioned as both a dining and leisure space for domestic staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
