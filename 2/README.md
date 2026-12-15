@@ -155,8 +155,7 @@ Census records trace the continuity of this role across decades. In 1905, Willia
 
 [Source: NPGallery, “Glenmont, interior, first floor, Butler’s Pantry.”](https://npgallery.nps.gov/EDIS/AssetDetail/3bb190fa-23b9-4314-88e7-5e06f0a468de)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570373 width=80% right caption="Glenmont, interior, first floor, Dining Room"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b1e01c9c58ca4832829dfbea67565d83/proxyhires.jpg width=80% right caption="Glenmont, interior, first floor, Dining Room"
 
 Early twentieth-century manuals defined the responsibilities of a dining-room waitress with exacting detail. In *The Up-to-Date Waitress*, first published in 1906, Janet McKenzie Hill outlined the daily and weekly care required to maintain a properly ordered dining room. Each morning, a fire was to be laid ready for lighting. The hearth brushed. Brass and steel polished with a dry cloth. Rugs swept carefully “with the nap,” hardwood borders wiped clean, and dust collected—not scattered—with cheesecloth. Windows were opened to air the room thoroughly.
 
@@ -166,8 +165,7 @@ Early twentieth-century manuals defined the responsibilities of a dining-room wa
 
 ### The Butler and the Waitress: Visibility, Service, and the Dining Room
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570396 width=80% left caption="Glenmont, interior, first floor, Dining Room, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/819166c1ba64407da9d377b2e7984813/proxyhires.jpg width=80% left caption="Glenmont, interior, first floor, Dining Room, October 21, 1960."
 
 Johanna, remembered by Mina’s secretary Lynn Given in a 1990 interview as “the German waitress,” worked in one of the most visible rooms of Glenmont—the dining room. While others labored in kitchens or private chambers, Johanna’s work unfolded at the threshold between family and guest. She was present when meals were served, yet her presence was meant to dissolve into the background. A contemporary [idealized image of a maid or waitress in domestic service](https://www.thehenryford.org/collections/explore/artifact/480947?AssetId=THF290826), preserved by The Henry Ford, suggests how early twentieth-century visual culture often represented women servants as orderly, efficient, and quietly attentive.
 
@@ -204,8 +202,7 @@ MOTHER
 
 ## Maintaining the Second Floor
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570375 left width=80% caption="Figure 117. Second-floor plan of Glenmont, 1963."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-plan-color-coded.png left width=80% caption="Figure 117. Second-floor plan of Glenmont, 1963."
 
 If the first floor of Glenmont functioned as a stage for hospitality, business, and public identity, the second floor operated as a carefully guarded interior. By the early twentieth century, the Edison family lived under the weight of international fame. Visitors arrived regularly—industrialists, politicians, reporters, and admirers of Thomas Edison’s inventions. Yet above the formal reception rooms lay spaces intended for retreat: bedrooms, family sitting rooms, and circulation halls that mediated intimacy. Privacy here was not simply architectural; it was managed through labor.
 
@@ -215,8 +212,7 @@ If the first floor of Glenmont functioned as a stage for hospitality, business, 
 
 Mina’s correspondence reveals how carefully this balance was maintained. In a [September 1925 letter](https://edisondigital.rutgers.edu/document/X018A9GP), writing of household disruptions, she noted that Madeleine did not wish to arrive to “a house full of maids.” The preference was not for the absence of labor, but for its discretion. Mina reassured her correspondent that Lena and Bessie could prepare the upstairs beds without unnecessary commotion, and that additional help need not be summoned. The work would be done—but unseen.
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570377 width=80% right caption="Glenmont, interior, second floor, upper main hall, facing northeast"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/d68355392f264dd18cf81f628d26d789/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, upper main hall, facing northeast"
 
 The second floor was a family-only zone that nonetheless required constant maintenance: beds aired and remade, linens smoothed, rugs brushed, baths refreshed, hallways kept immaculate. Unlike the public rooms below, labor here was less performative but more intimate. Servants entered spaces closest to the body—bedchambers, dressing tables, bath linens—and were expected to withdraw without leaving evidence of their presence. In a household where reputation mattered, discretion was as important as cleanliness.
 
@@ -228,8 +224,7 @@ The second floor thus represents a paradox of elite domestic life: the more famo
 
 ### Cleaning the Family Bedrooms
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570379 left width=80% caption="Room 203, Edison Bedroom"
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/edison-bedroom-drawing.png left width=80% caption="Room 203, Edison Bedroom"
 
 The second floor demanded a form of labor that was both intimate and disciplined. Bedrooms had to be aired, beds remade, dressing areas maintained, and textiles kept in orderly rotation. Unlike the public spaces below, family bedrooms were not staged for guests, but they were no less carefully managed. Their maintenance depended on workers whose presence was meant to disappear into the finished order of the room.
 
@@ -239,8 +234,7 @@ The second floor demanded a form of labor that was both intimate and disciplined
 
 #### Martha Michel – Mina Edison’s Personal Maid
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570381 width=80% right caption="Historic image associated with upper-floor domestic work at Glenmont."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/d807142d4de84f24befe93cfcb825231/proxyhires.jpg width=80% right caption="Historic image associated with upper-floor domestic work at Glenmont."
 
 On the second floor and in the adjoining sewing spaces, Martha Michel’s work unfolded in intimate proximity to the family. Remembered by Lynn Given as Madam Edison’s Swiss personal maid, Martha shared workspace with Given on the third floor and moved freely between bedrooms, dressing rooms, and private quarters. She sewed, ironed, and managed clothing; she prepared personal items and traveled regularly with the Edisons to Fort Myers, riding in the car with Edison himself while other staff took the train. Mina's secretary Lynn recalled her fierce wit and sharp humor, though formal boundaries remained intact: “I couldn’t really be as casual with her as I would love to have been.” Martha’s labor was more intimate than that of the waitress or houseman—but still structured by hierarchy.
 
@@ -248,8 +242,7 @@ On the second floor and in the adjoining sewing spaces, Martha Michel’s work u
 
 #### Mollie Schaar — General Servant
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570383 width=80% left caption="Historic image associated with servant labor in the circulation and support spaces of Glenmont"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/6838c9af6e9342d68376f3b0a24376fc/proxyhires.jpg width=80% left caption="Historic image associated with servant labor in the circulation and support spaces of Glenmont"
 
 Mollie C. Schaar, a 45-year-old Swedish-born widow recorded in the 1910 federal census, represents the elastic category of “servant.” Born in Sweden around 1865 and immigrating in 1880, Mollie was fully literate, English-speaking, and steadily employed as a wage earner in private domestic service. Unlike the more specialized roles of chambermaid or parlor maid, Mollie’s labor likely moved across floors. General servants often maintained staircases and hallways, assisted with rug beating, carried linens between laundry and bedrooms, and absorbed overflow work during illness or heavy entertaining seasons. She would have supported Julia in deeper cleaning cycles and reinforced first-floor readiness when guest activity increased. If Jennie worked where guests saw and Julia worked where family slept, Mollie worked in the connective tissue of the house—circulation spaces, upper halls, and the third-floor servant quarters. Her labor was infrastructural: stabilizing the house after disruption, sustaining continuity between rooms, and ensuring that more specialized work could proceed smoothly.
 
@@ -265,8 +258,7 @@ Floor cleaning required a changing set of tools, many of which may have been sto
 
 ## 2c. Child Care & Intimacy Work
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570385 right width=80% caption="Madeleine Edison with nurse Helena McCarthy"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/1973b98812bc42648d442144c635e5df/proxyhires.jpg right width=80% caption="Madeleine Edison with nurse Helena McCarthy"
 
 Helena “Lena” McCarthy was born in Ireland in September 1863 and immigrated to the United States in the late 1880s. By the early 1890s, she had entered service in the Edison household at Glenmont, where a photograph of Lena holding Madeleine Edison suggests her early duties included nursery and child care. By 1895, she appears in the New Jersey State Census at Glenmont as Lena McCarthy, confirming her position as a live-in servant.
 
@@ -276,8 +268,7 @@ Child care at Glenmont belonged to a category of domestic labor that was both pr
 
 [Source: NPGallery, “Madeleine Edison with Nurse Helena McCarthy”](https://npgallery.nps.gov/EDIS/AssetDetail/1973b988-12bc-4264-8d44-2144c635e5df)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570388 width=80% left caption="Glenmont, interior, third floor, hall, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/9a4f64453d5c4a67867a2800688ad28b/proxyhires.jpg width=80% left caption="Glenmont, interior, third floor, hall, October 21, 1960."
 
 The third floor helps make this intimacy visible as architecture. Domestic workers who cared for children and maintained family life often moved between nursery spaces, bedrooms, storage areas, and their own servant quarters. Their labor crossed boundaries between work space and living space, between family privacy and staff presence. Child care was therefore not only a task but a form of constant access: to children, to family routines, and to the private rhythms of the household.
 
@@ -285,8 +276,7 @@ The third floor helps make this intimacy visible as architecture. Domestic worke
 
 [Source: NPGallery, “Glenmont, interior, third floor, hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/9a4f6445-3d5c-4a67-867a-2800688ad28b)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570390 width=80% right caption="Glenmont, interior, third floor, Charles Edison’s Bedroom, October 21, 1960"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/284e62f11da84ce1b9fba3fd4610ae6e/proxyhires.jpg width=80% right caption="Glenmont, interior, third floor, Charles Edison’s Bedroom, October 21, 1960"
 
 Lena’s work consisted primarily of intimacy work. She moved through nursery, bedroom, and dressing spaces, tending to clothing, routines, and the emotional steadiness of the household. When she fell ill with “La Grippe,” her absence was remarked upon with concern—evidence that her labor extended beyond task to attachment.
 
@@ -310,8 +300,7 @@ The intimacy of Lena’s labor is especially visible in a July 21, 1889 letter f
 
 #### Transcription
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570392 width=80% right caption="Madeleine Edison with Nurse Helena McCarthy and possibly Charles Edison"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/40670a420a5b439cb4e84109e1535c7f/proxyhires.jpg width=80% right caption="Madeleine Edison with Nurse Helena McCarthy and possibly Charles Edison"
 
 “Your little pet is well [Lena] and I have just come in from taking out in her little carriage around the lawn. Leana has her now. She walked three or four steps all alone today. I think she will walk soon. I went upstairs to see her this morning just as she waked up and Leana has her putting on her stocking and shoes neither of them saw me. I took a long time and watched them. Leana is very kind and good to dear little pet. She would ask where is papa’s babe. Madeline would put her hand on her breast and pat it and the same when asked where Mama’s pet was and Leana would ask do you want to see mama and papa and then she look in Leana in the face and laugh — want to go right away she would kiss Leana and do everything to get Leana started. I do not think she ever forget her dear Papa and Mama no no she looks at each picture and kisses them. I do hope these few lines will find you well also all the dear ones that are with you.”
 
@@ -329,8 +318,7 @@ Lena’s care work was embedded within a larger family network. Her labor connec
 
 “Your little pet is well Eddie and I have just come in from taking out in her little carriage around the lawn. Leana has her now she walked three or four steps all alone today. I think she will walk soon. I went upstairs to see her this morning just as she waked up and Leana has her putting on her stocking and shoes neither of them saw me. I took a long time and watched them. Leana is very kind and good to dear little pet. She would ask where is papa’s babe. Madeline would put her hand on her breast and pat it and the same when asked where Mama’s pet was and Leana would ask do you want to see mema and papa and then she look in Leana in the face and laugh — want to go right away she would kiss Leana and do everything to get Leana started. I do not think she ever forget her dear Papa and Mama no no she looks at each picture and kisses them. I do hope these few lines will find you well also all the dear ones that are with you. I received those night dress and will get them. The — did not get here until Saturday afternoon. I wish we could hear from each other often. How is dear little Theodore I do hope well also all the other will they all come home before going to the lake. Pa and ___ is there now. This is a lovely day here. I do hope you will have fine weather while on the water why does Jennie not write to me and tell me how all are and what all are going to do. I would love to hear. O there is a locust singing just now the first I have heard. I do hope they will not get — around here, they do a great deal of damage to everything. Well darling I will close hoping all are well and happy kiss each other for mother.”
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/2/570394 width=80% left caption="Mina Miller Edison with her children at Glenmont, circ 1900"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/c89effee619b4c7f88ec8d2e46a592ec/proxyhires.jpg width=80% left caption="Mina Miller Edison with her children at Glenmont, circ 1900"
 
 Lena’s work placed her in close contact with the Edison children, Mina Edison and Mina’s mother, Mary Valinda Miller. In the letters here, Mary Valinda describes watching Lena care for Madeleine—putting on her stockings and shoes, speaking to her about her parents, and helping her move through the day. These details show how child care at Glenmont involved more than supervision. Lena helped sustain the daily routines, attachments, and comforts that connected the Edison children to their parents and grandparents. Her long service meant that she remained part of the family’s domestic life for years, remembered not simply as an employee, but as someone whose care work made her a familiar and trusted presence.
 
@@ -340,8 +328,7 @@ Lena’s work placed her in close contact with the Edison children, Mina Edison 
 
 ### Intimacy and Access to Private Spaces
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570404 width=80% right caption="Glenmont, interior, second floor, Family Living Room"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/d575674ae559458d9bd079cc8f47d5c9/original.jpg width=80% right caption="Glenmont, interior, second floor, Family Living Room"
 
 *About the image: Interior view of Glenmont’s second-floor Family Living Room, showing a sitting area facing the windows. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
@@ -369,15 +356,13 @@ Loving you
 Your lover  
 TAE
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570400 width=80% right caption="Glenmont, interior, second floor, 1955"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/74af63a156734b07b2375dc7a4b5d616/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, 1955"
 
 *About the image: Glenmont, interior, second floor, Family Living Room, living and sitting room, facing northwest and rear of house, 1955. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
 [Source: NPGallery, “Glenmont, interior, second floor, Family Living Room, living and sitting room, facing northwest and rear of house.”](https://npgallery.nps.gov/EDIS/AssetDetail/74af63a1-5673-4b07-b237-5dc7a4b5d616)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570398 width=80% left caption="Mina Edison and Charles Edison at Glenmont, circa 1940."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/bbee552aac424f33b0a4408923c7872c/proxyhires.jpg width=80% left caption="Mina Edison and Charles Edison at Glenmont, circa 1940."
 
 Private family rooms such as the living room remind us that intimacy work was not confined to the nursery. Workers like Lena moved through sitting rooms, bedrooms, dressing spaces, and hallways as part of the family’s everyday life. Over time, this kind of labor required not only skill, but trust. Long-term employees were permitted into spaces that held the family’s routines, conversations, illnesses, clothing, and personal belongings. Lena’s years of service meant that she became a familiar presence in these rooms, helping to sustain comfort and continuity across decades.
 
@@ -429,8 +414,7 @@ The den offered another setting for family gathering within Glenmont. Like the s
 
 ## Laundry Work
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570363 width=80% left caption="First-floor plan of Glenmont"
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/first-floor-plan-color-coded.png width=80% left caption="First-floor plan of Glenmont"
 
 Laundry at Glenmont evolved alongside the house itself. The original laundry room, located in the northeast corner of the service wing, measured just 13 by 12 feet. By July 1884, it was expanded to more than 19 by 15 feet and fitted with two additional windows—likely to improve ventilation, release steam, and reduce mildew. The enlargement suggests that washing, boiling, and drying were already generating substantial heat and moisture. The room grew because the labor required it. The laundry room was located to the left after entering through the servant entry.
 
@@ -438,15 +422,13 @@ Laundry at Glenmont evolved alongside the house itself. The original laundry roo
 
 [Source: Barbara A. Yocum, *The House at Glenmont: Historic Structure Report, Edison National Historic Site, West Orange, New Jersey, Volume I*](https://npshistory.com/publications/edis/hsr-glenmont-v1.pdf)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570402 width=80% right caption="Glenmont, exterior, side and driveway to entrance, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/aefd338804674304ac03512377df1d18/proxyhires.jpg width=80% right caption="Glenmont, exterior, side and driveway to entrance, October 21, 1960."
 
 *About the image: Exterior view of Glenmont showing the side of the house and driveway entrance near the service wing. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
 [Source: NPGallery, “Glenmont, exterior, side and driveway to entrance.”](https://npgallery.nps.gov/EDIS/AssetDetail/aefd3388-0467-4304-ac03-512377df1d18)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570406 width=80% left caption="Glenmont, interior, first floor, Laundry Room, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/d8f78dfc4f1247eb843b635f32b6dee6/proxyhires.jpg width=80% left caption="Glenmont, interior, first floor, Laundry Room, October 21, 1960."
 
 Between 1908 and 1912, Mrs. Michael Cox and Mrs. John Purdue were repeatedly paid for laundry labor in concentrated bursts. In February 1908, Mrs. Cox was paid for forty-two days at $1.25 per day, totaling $52.50. In March and April 1909, she worked forty-six combined days of “housecleaning and laundry,” earning $57.50. Mrs. Purdue’s compensation in 1909–1910 was often calculated at $1.50 per day, with stretches of twenty-eight or more days in a single month, amounting to $35 or more per cycle. These payments indicate wage labor performed in measured intervals rather than full-time live-in service. Laundry was accumulation-based: it surged after entertaining seasons, during spring cleaning, or before travel to Florida. Compensation by the day underscores the physical intensity of the work. At $1.25–$1.50 per day, a forty-day cycle could yield between $50 and $60—significant pay, but earned through prolonged manual exertion.
 
@@ -470,8 +452,7 @@ Laundry work also depended on smaller consumable goods that rarely survive in ho
 
 The Thor washer at Glenmont should be read alongside both older laundry routines and newer commercial products. Periodicals such as [*The Ladies’ Home Journal*](https://archive.org/details/sim_ladies-home-journal_1884-09_1_10/page/n7/mode/2up) circulated household advice and advertisements to middle-class women readers, while electrical trade publications such as [*Electrical World*](https://www.google.com/books/edition/Electrical_World/J0QIibVrgDAC?hl=en&gbpv=1&dq=Hurley+Machine+Co+Thor+Electric+Washer+and+Wringer&pg=PA1047&printsec=frontcover) and [*Electrical Record and Buyer’s Reference*](https://www.google.com/books/edition/Electrical_Record_and_Buyer_s_Reference/a4A2AQAAMAAJ?hl=en&gbpv=1&dq=Hurley+Machine+Co+Thor+Electric+Washer+and+Wringer&pg=PA183&printsec=frontcover) presented electric laundry equipment as part of a modernizing household economy.
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570408 right width=80%
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/laundry-yard-clothesline-posts.png right width=80%
 
 By 1896, an outdoor drying yard was first documented. Wet linens—bed sheets from the second floor, tablecloths from the dining room, bath towels, and undergarments—would have been carried outside for fresh-air drying. Outdoor work areas were similarly screened from public view. The laundry yard was positioned to the side of the house behind trees and plantings, reflecting broader late nineteenth-century expectations that domestic labor remain largely invisible despite being essential to the operation of the estate.
 
@@ -483,8 +464,7 @@ Hooks inside the laundry room indicate that, during rain or winter, clotheslines
 
 [Source: National Park Service, *Cultural Landscapes Inventory: Glenmont Estate*](https://npshistory.com/publications/edis/cli-glenmont-estate.pdf)
 
-.ve-media default:https%3A//
-https://edisondigital.rutgers.edu/iiif/570412 left width=80%
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/glenmont-sewing-room-drawing.png left width=80%
 
 Laundry work did not end with washing and drying. Clean textiles had to be sorted, folded, mended, pressed, and returned to bedrooms, bathrooms, dining spaces, and storage closets. The third-floor sewing room suggests how textile maintenance connected laundry to other forms of domestic labor. Sewing, mending, ironing, and clothing repair kept household goods usable and extended the life of garments, linens, and service textiles.
 
