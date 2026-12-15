@@ -6,20 +6,6 @@
     - [Beyond the House](/4)
     - [Rest and Respite](/5)
 
-# Hosting Glenmont
-
-WORKING NOTE TO REMOVE - Sections include:
-- Preparing for Guests
-- Welcoming Guests
-- The Reception Hall
-- Signing the Guest Book
-- Jennie Evenson, Parlor Maid
-- From Reception to Drawing Room
-- The Drawing Room and Conservatory
-- Service Systems: The Dumbwaiter and the Butler
-- Special Occasions
-- Extra Waitresses: Labor on Call
-
 # Section 3 - Hosting at Glenmont
 
 Hosting at Glenmont transformed the house into a social and public-facing space. Guests arrived for meals, family celebrations, laboratory-related visits, holidays, and formal occasions connected to Thomas Edison’s fame and Mina Edison’s role as hostess. These visits activated work across the estate: rooms had to be cleaned, fires prepared, flowers arranged, silver polished, meals planned, guest rooms readied, automobiles received, and extra help sometimes brought in.
