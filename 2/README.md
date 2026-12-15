@@ -100,15 +100,15 @@ Mina Edison’s instructions to Samuel Insull reveal how domestic management at 
 
 .ve-media https://edisondigital.rutgers.edu/iiif/2/D8614M width=80% right
 
-Oak Place, Aug. 30/86
+> Oak Place, Aug. 30/86
 
-My dear Mr. Insull,
+> My dear Mr. Insull,
 
-There will be two brothers, Mr. Edison, the children and myself to take on to have dinner prepared for our Thursday noon and also wish you to make one of our “happy” number.
+> There will be two brothers, Mr. Edison, the children and myself to take on to have dinner prepared for our Thursday noon and also wish you to make one of our “happy” number.
 
-Will you please tell Lena that I should like to have her have everything in readiness and to serve at table. She is the upstairs girl.
+> Will you please tell Lena that I should like to have her have everything in readiness and to serve at table. She is the upstairs girl.
 
-And to Mary the cook I would like to have you give her this bill of fare—
+> And to Mary the cook I would like to have you give her this bill of fare—
 
 Stuffed Duck  
 Baked sweet potato  
