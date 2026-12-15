@@ -17,7 +17,7 @@ TECH/WORKING NOTE TO REMOVE - Sections in outline not included in markdown:
 
 ## Glenmont as a Working Estate
 
-.ve-media https://edison.rutgers.edu/images/exhibits/working-estate/glenmont-estate-plan.jpg left width=80%  caption="Cultural Landscape Inventory: Glenmont Estate"
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/50cbb47432da45e392d9dcfee8ee37d4/proxymdres.jpg left width=80%  caption="Cultural Landscape Inventory: Glenmont Estate"
 
 The Glenmont estate, located near the intersection of Park Way and Honeysuckle Avenue, is part of Llewellyn Park, America’s first gated community. Soon after purchasing the estate for Mina Edison, Thomas Edison bought nearby land to build his West Orange laboratory, which was operational by 1887 and transformed the area into a busy industrial hub.
 
