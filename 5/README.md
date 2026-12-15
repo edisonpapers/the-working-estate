@@ -31,42 +31,49 @@ Yet rest at Glenmont was never fully separate from work. Domestic workers lived 
 ## Living Where You Work
 {: .wrap}
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg .right alt="Interior view of Glenmont’s third-floor hall." caption="Glenmont, interior, third floor, hall, October 21, 1960. The third-floor hall connected the servant bedrooms and work spaces, making it both a circulation route and a reminder that staff life remained close to the working structure of the house. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
-
-[Source: NPGallery, “Glenmont, interior, third floor, hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/b42e13e3-5b13-4953-94a1-13671e8e0b31)
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg width=80% right Caption="Glenmont, interior, third floor, hall, October 21, 1960."
 
 The third floor offered domestic workers a degree of separation from the public rooms of Glenmont. Unlike the kitchen, laundry, pantry, or dining room, these spaces were not primarily designed for production or display. They offered a place to sleep, sit, dress, keep personal belongings, and withdraw from the more visible work of the house.
 
 But the third floor was not outside the labor system. Glenmont’s annunciator system connected family rooms, service spaces, and staff movement through bells and signals. In Mr. Charles’s third-floor room, a call button connected to the main annunciator board in the kitchen, where the station was labeled “Third South.” A signal bell in that room was also connected to a button in Thomas and Mina Edison’s second-floor bedroom. This meant that even upstairs rooms could be tied into the household’s system of summons, response, and service.
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg .left alt="Interior view of a third-floor bedroom at Glenmont." caption="Glenmont, interior, third floor, bedroom, October 21, 1960. The room is modest but furnished, showing the kind of clean and orderly accommodation available in the upper-floor servant spaces. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
+*About the image: Interior view of Glenmont’s third-floor hall. The third-floor hall connected the servant bedrooms and work spaces, making it both a circulation route and a reminder that staff life remained close to the working structure of the house. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
-[Source: NPGallery, “Glenmont, interior, third floor, bedroom.”](https://npgallery.nps.gov/EDIS/AssetDetail/492c85f6-1f91-41ab-8776-5799879f775c)
+[Source: NPGallery, “Glenmont, interior, third floor, hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/b42e13e3-5b13-4953-94a1-13671e8e0b31)
+
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/492c85f61f9141ab87765799879f775c/proxyhires.jpg width=80% .left caption="Glenmont, interior, third floor, bedroom, October 21, 1960."
 
 These rooms complicate any simple story about servant life at Glenmont. They were not neglected spaces. The furnishings suggest that live-in workers had access to clean, heated, and usable accommodations. At the same time, the location of these rooms inside the working house meant that privacy was limited. A servant could rest, but not fully leave work behind. The bell could always ring.
 
 The third floor was therefore both refuge and workplace. It gave domestic workers a place of their own, but that place remained within the sound, movement, and expectations of the Edison household.
 
+*About the image: Interior view of a third-floor bedroom at Glenmont. The room is modest but furnished, showing the kind of clean and orderly accommodation available in the upper-floor servant spaces. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
+
+[Source: NPGallery, “Glenmont, interior, third floor, bedroom.”](https://npgallery.nps.gov/EDIS/AssetDetail/492c85f6-1f91-41ab-8776-5799879f775c)
+
 *Source note: Barbara A. Yocum, *The House at Glenmont: Historic Structure Report, Volume II, Edison National Historic Site, West Orange, New Jersey* (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 712.*
 
 ### Bathrooms, Cleanliness, and the Working Environment
-{: .wrap}
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/bf0955feba514eccbe1ad1281a7da76b/proxyhires.jpg .right alt="Interior view of Glenmont’s second-floor bathroom off the hall." caption="Glenmont, interior, second floor, bathroom off hall, October 21, 1960. Bathrooms were part of the domestic infrastructure that made Glenmont livable, but they also required regular cleaning, stocking, and maintenance by household staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
-
-[Source: NPGallery, “Glenmont, interior, second floor, bathroom off hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/bf0955fe-ba51-4ecc-be1a-d1281a7da76b)
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/bf0955feba514eccbe1ad1281a7da76b/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, bathroom off hall, October 21, 1960."
 
 Bathrooms at Glenmont were signs of comfort, hygiene, and modern domestic life, but they were also working spaces. Sinks, tubs, mirrors, floors, towels, and fixtures required repeated attention. For staff living and working in the house, access to bathrooms was part of the material environment of domestic service. These rooms suggest a household that provided clean, functional accommodations, even as employees remained within the daily demands of service.
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/f811d19e072743bfa73ffd3fcc237d0b/proxyhires.jpg .left alt="Interior view of Glenmont’s third-floor bathroom basin." caption="Glenmont, interior, third floor, bathroom basin, October 21, 1960. The third-floor bathroom basin helps document the practical facilities available near servant rooms and upper-floor work spaces. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
+*About the image: Interior view of Glenmont’s second-floor bathroom off the hall. Bathrooms were part of the domestic infrastructure that made Glenmont livable, but they also required regular cleaning, stocking, and maintenance by household staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
-[Source: NPGallery, “Glenmont, interior, third floor, bathroom basin.”](https://npgallery.nps.gov/EDIS/AssetDetail/f811d19e-0727-43bf-a73f-fd3fcc237d0b)
+[Source: NPGallery, “Glenmont, interior, second floor, bathroom off hall.”](https://npgallery.nps.gov/EDIS/AssetDetail/bf0955fe-ba51-4ecc-be1a-d1281a7da76b)
+
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/f811d19e072743bfa73ffd3fcc237d0b/proxyhires.jpg width=80% left caption="Glenmont, interior, third floor, bathroom basin, October 21, 1960."
 
 Cleanliness was also a learned practice. Domestic service required knowledge of how to sweep, scrub, dust, wash, polish, and keep rooms sanitary. A comparative photograph from The Henry Ford, [“Industrial School, Girls Sweeping and Reading a Lesson, 1890–1915”](https://www.thehenryford.org/collections/explore/artifact/385313?AssetId=THF38042), shows how domestic skills could be taught as formal training. While this image is not connected to Glenmont, it helps contextualize the kinds of practical knowledge expected of women and girls entering household labor.
 
+*About the image: Interior view of Glenmont’s third-floor bathroom basin. The third-floor bathroom basin helps document the practical facilities available near servant rooms and upper-floor work spaces. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
+
+[Source: NPGallery, “Glenmont, interior, third floor, bathroom basin.”](https://npgallery.nps.gov/EDIS/AssetDetail/f811d19e-0727-43bf-a73f-fd3fcc237d0b)
+
 ### Staff Mobility, Education, and Dependence
 
-<iframe src="https://edisondigital.rutgers.edu/uv.html#?manifest=https://edisondigital.rutgers.edu/iiif/2/X467AI/manifest&c=0&m=0&cv=0&config=&locales=en-GB:English (GB),cy-GB:Cymraeg,fr-FR:Français (FR),pl-PL:Polski,sv-SE:Svenska&xywh=-302,-182,1352,1316&r=0" width="560" height="420" allowfullscreen frameborder="0" title="[X467AI], Letter from Mina Miller (Mrs Thomas A.) Edison to Cora Wise (Mrs Ira M.) Miller, September 11th, 1925"></iframe>
+.ve-media https://edisondigital.rutgers.edu/iiif/X467AI width=80% left
 
 *Mina Miller Edison to Cora Wise Miller, September 11, 1925. Thomas A. Edison Papers Digital Edition, Rutgers University. Document ID: X467AI. In this letter, Mina describes the difficulty of finding a cook, the departure of two upstairs workers who had gone to Columbia to study English and social service, and her reliance on long-term employees such as Lena, Henry, and Bessie.*
 
@@ -83,19 +90,22 @@ This letter gives visitors a clearer sense of Glenmont as a working environment.
 The letter also shows the importance of long-term staff. Lena, Henry, and Bessie appear as people Mina relied on when the household was short-staffed. Glenmont may have offered clean accommodations, structured work, and opportunities for some employees to pursue self-improvement, but it was also a demanding workplace. Maintaining comfort for the Edison family required constant adjustment: hiring from New York, managing absences, depending on experienced workers, and asking remaining staff to help “out the situation.
 
 ## Lucy Bogue: Companion, Teacher, and Trusted Household Presence
-{: .wrap}
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/48f5a261bf034cab9360ac5d61152543/proxymdres.jpg .right alt="Theodore Edison as a boy playing the piano in the Den at Glenmont, with Miss Lucy Bogue seated beside him." caption="Theodore Edison as a boy playing the piano in the Den at Glenmont, with Miss Lucy Bogue at his side, 1907. Photograph by Byron, N.Y. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
-
-[Source: NPGallery, “Theodore Edison as a boy playing the piano in Den at Glenmont, Miss Lucy Bogue at his side.”](https://npgallery.nps.gov/EDIS/AssetDetail/48f5a261-bf03-4cab-9360-ac5d61152543)
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/48f5a261bf034cab9360ac5d61152543/proxymdres.jpg width=80% right aption="Theodore Edison as a boy playing the piano in the Den at Glenmont."
 
 Lucy Bogue occupied an unusual position in the Edison household. She first entered the family’s orbit as a music teacher for the Edison children, but over time became a trusted companion, family associate, and source of emotional support for Mina Edison. She was not a domestic worker in the same sense as a cook, chambermaid, laundress, or parlor maid. Yet she lived close to the household’s rhythms, traveled with the family, helped with children, and remained part of Mina’s intimate circle for decades.
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/16334da34bc34ddab8dbd9ab45ce01c5/proxymdres.jpg .left alt="Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, Idabelle Smith Firestone, and others at the Firestones’ estate." caption="Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, Idabelle Smith Firestone, and others at the Firestones’ estate, 1931. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
+*About the image: Theodore Edison as a boy playing the piano in the Den at Glenmont, with Miss Lucy Bogue seated beside him, 1907. Photograph by Byron, N.Y. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
-[Source: NPGallery, “Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, his wife Idabelle Smith Firestone, and others at the Firestones’ estate.”](https://npgallery.nps.gov/EDIS/AssetDetail/16334da3-4bc3-4dda-b8db-d9ab45ce01c5)
+[Source: NPGallery, “Theodore Edison as a boy playing the piano in Den at Glenmont, Miss Lucy Bogue at his side.”](https://npgallery.nps.gov/EDIS/AssetDetail/48f5a261-bf03-4cab-9360-ac5d61152543)
+
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/16334da34bc34ddab8dbd9ab45ce01c5/proxymdres.jpg width=80% left caption="Thomas Edison, Mina Edison, and Lucy Bogue at the Firestones' estate, 1931."
 
 Bogue’s presence helps show that household labor and household intimacy did not always fit neatly into job categories. Companions, teachers, secretaries, and trusted family associates could perform forms of care, supervision, emotional labor, and memory work that overlapped with domestic service while carrying a different social status. In the Edison household, Bogue appears as someone both inside and slightly apart from the servant hierarchy.
+
+*About the iamge: Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, Idabelle Smith Firestone, and others at the Firestones’ estate. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
+
+[Source: NPGallery, “Thomas Edison, Mina Edison, and Lucy Bogue visiting Harvey Firestone, his wife Idabelle Smith Firestone, and others at the Firestones’ estate.”](https://npgallery.nps.gov/EDIS/AssetDetail/16334da3-4bc3-4dda-b8db-d9ab45ce01c5)
 
 ### Lucy Bogue’s Bedroom
 {: .cards}
@@ -141,18 +151,21 @@ The contrast between Bogue and Lena reveals hierarchy within intimacy. Long serv
 
 ## Break Time
 
-`image src=images/second-floor-service-plan.png alt="Color-coded floor plan of Glenmont showing family rooms, service spaces, bathrooms, halls, and stair circulation." caption="Second-floor plan of Glenmont, 1963. Room labels added by Melissa Benbow Flowers, 2026. Rooms color coded by Michael Faist, 2026. From Barbara A. Yocum, The House at Glenmont: Historic Structure Report, Edison National Historic Site, West Orange, New Jersey, Volume I (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 484."`
+default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Second-floor plan of Glenmont, 1963."
+
+*About the image: Color-coded floor plan of Glenmont showing family rooms, service spaces, bathrooms, halls, and stair circulation." Room labels added by Melissa Benbow Flowers, 2026. Rooms color coded by Michael Faist, 2026. From Barbara A. Yocum, The House at Glenmont: Historic Structure Report, Edison National Historic Site, West Orange, New Jersey, Volume I (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 484.*
 
 ### The Servants’ Dining Room
-{: .wrap}
 
-`image src=images/servants-dining-room-drawing-glenmont.png .right alt="Drawing of Glenmont’s Servants’ Dining Room, Room 105, showing a table and chairs, rocking chairs, fireplace, cabinet, side furniture, rug, and framed wall decorations." caption="Room 105, Servants’ Dining Room. Drawing of Glenmont’s first-floor servants’ dining room. From The House at Glenmont, Volume II: Furnishing Plan. Image credit: National Park Service, Thomas Edison National Historical Park."`
+default:https%3A//edison.digital.edu/images/exhibits/working-estate/servants-dining-room-drawing-glenmont.png width=80% right caption="Room 105, Servants’ Dining Room."
 
 The dining room for domestic workers had many names over the six decades that Mina Edison managed the home. It was called the “Servants’ Hall” by *American Architect and Building News* in 1881. In an 1886 inventory, it was described as the “Servants’ Dining Room,” and painting estimates from 1905–1907 continued to use that name. From the early 1900s through 1931, appraisals shifted to “Help’s Dining Room,” “Helps’ Dining Room,” and finally “Service Dining Room.” These changing names suggest how language and social perceptions of service labor evolved over time, especially during transitions in household management and ownership.
 
 Domestic staff used this space for both dining and leisure. The basic room layout remained largely unchanged from 1881. Furnishings included a table and chairs, two rocking chairs, a phonograph with records, a small bookcase, and, by 1930, a piano. Staff likely had limited structured leisure time, and this room was one of the few areas where relaxation was sanctioned. The inclusion of a phonograph, books, and piano suggests that the working environment of the house allowed some space for music, reading, and creative leisure.
 
 In 1907, the architectural firm Allen & Collens proposed major alterations that would have removed the north and south walls and expanded adjacent rooms. These plans were not executed. Today, the room is furnished circa 1920.
+
+*About the image: Drawing of Glenmont’s Servants’ Dining Room, Room 105, showing a table and chairs, rocking chairs, fireplace, cabinet, side furniture, rug, and framed wall decorations. From The House at Glenmont, Volume II: Furnishing Plan. Image credit: National Park Service, Thomas Edison National Historical Park.
 
 *Source: Barbara A. Yocum, The House at Glenmont: Historic Structure Report, Volume I, Edison National Historic Site, West Orange, New Jersey (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 315.*
 
@@ -180,7 +193,9 @@ This expectation connected comfort to discipline. Clean rooms, orderly furnishin
 
 [Source: Thomas A. Edison Papers Digital Edition, Document FI001ACM](https://edisondigital.rutgers.edu/document/FI001ACM)
 
-`image src=https://npgallery.nps.gov/EDIS/GetAsset/b2eee9d4a0dc4983ac1bd2731fd93f6f/proxyhires.jpg alt="Interior view of Glenmont’s first-floor Servant’s Dining Room." caption="Glenmont, interior, first floor, Servant’s Dining Room, October 21, 1960. The servants’ dining room functioned as both a dining and leisure space for domestic staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."`
+default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b2eee9d4a0dc4983ac1bd2731fd93f6f/proxyhires.jpg width=80% right caption="Glenmont, interior, first floor, Servant’s Dining Room, October 21, 1960."
+
+*About the image: Interior view of Glenmont’s first-floor Servant’s Dining Room. The servants’ dining room functioned as both a dining and leisure space for domestic staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
 [Source: NPGallery, “Glenmont, interior, first floor, Servant’s Dining Room.”](https://npgallery.nps.gov/EDIS/AssetDetail/b2eee9d4-a0dc-4983-ac1b-d2731fd93f6f)
 
