@@ -28,10 +28,8 @@ Yet rest at Glenmont was never fully separate from work. Domestic workers lived 
 *Room 307, Servant’s Room #2. Drawing of a third-floor servant’s bedroom at Glenmont. From *The House at Glenmont, Volume II: Furnishing Plan*. Image credit: National Park Service, Thomas Edison National Historical Park.*
 
 ## Living Where You Work
-{: .wrap}
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg width=80% right Capt
-ion="Glenmont, interior, third floor, hall, October 21, 1960."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/b42e13e35b13495394a113671e8e0b31/proxyhires.jpg width=80% right caption="Glenmont, interior, third floor, hall, October 21, 1960."
 
 The third floor offered domestic workers a degree of separation from the public rooms of Glenmont. Unlike the kitchen, laundry, pantry, or dining room, these spaces were not primarily designed for production or display. They offered a place to sleep, sit, dress, keep personal belongings, and withdraw from the more visible work of the house.
 
