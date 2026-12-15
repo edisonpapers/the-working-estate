@@ -6,14 +6,7 @@
     - [Beyond the House](/4)
     - [Rest and Respite](/5)
 
-# Beyond the House
-
-WORKING NOTE TO REMOVE - Sections include:
-- Staff Organization and Work Beyond Glenmont
-- “Men’s Labor”: Landscaping and Chauffeuring
-- Grounds Maintenance: Michael Doyle and George Atkinson
-- Chauffeurs, Automobiles, and the Garage
-- Security, Watchmen, and Estate Oversight
+# Section 4 - Beyond the House
 
 ## Staff Organization and Work Beyond Glenmont
 
