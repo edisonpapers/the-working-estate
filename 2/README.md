@@ -179,9 +179,9 @@ Johanna, remembered by Mina’s secretary Lynn Given in a 1990 interview as “t
 
 The butler’s responsibilities revolved around what might be called objects of authority: the corner china closet, marble-topped serving table, Dutch hall clock, Tiffany clock, silver trays, fire implements, screens, and lighting fixtures. These were not objects of constant handling. They required supervision, inspection, and periodic care. Silver was polished at intervals, not daily. Fire implements were managed seasonally. Clocks regulated movement and ceremony. Lighting and sightlines structured the room’s presentation.
 
-<---NEED THIS IMAGE `image #telegram-henry-bessie src=images/mina-telegram-henry-bessie-1925.jpg left width=80% ---> NEED THIS IMAGE
-
 #### Transcription
+
+.ve-media default:https%3A//edisondigital.rutgers.edu/files/square/X456ABB/xw7042.jpg width=80% right
 
 **Western Union Telegram**  
 Jacksonville, Fla., 9:36 A.M.  
