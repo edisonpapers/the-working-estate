@@ -33,7 +33,7 @@ The property included numerous outbuildings, a greenhouse, a small farm, the Gar
 
 ## 
 
-.ve-media https://edisondigital.rutgers.edu/iiif/2/570349 left left width=80% caption="National Park Service, “Glenmont”"
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/glenmont-estate-plan.jpg left left width=80% caption="National Park Service, “Glenmont”"
 
 The main house at Glenmont Estate contains twenty-nine principal rooms, not including closets and secondary service spaces. The third floor contained the servants’ bedrooms, the former children’s nursery, extra guest bedrooms, and attic space. The second floor contained the family’s bedrooms, bathrooms, and living spaces. The first floor included the main entry, reception spaces, staircase, and formal rooms for hosting guests. The cellar contained the boiler room, coal rooms, store room, pump room, wood room, and ash room.
 
