@@ -123,11 +123,12 @@ Bogue’s presence helps show that household labor and household intimacy did no
 
 *Glenmont, interior, third floor, Lucy Bogue’s Bedroom, October 21, 1960. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
+###
+
 Lucy Bogue’s room was one of the most clearly individualized third-floor spaces at Glenmont. Its furnishings suggest comfort, permanence, and a status different from the more standardized servant rooms nearby. The room helps visitors see hierarchy within the upper floor itself. All staff and household associates did not occupy the same position. Some workers lived in modest rooms designed for rest between duties; Bogue occupied a more personal space that reflected her unusual closeness to the family.
 
 Her room also shows why “rest and respite” cannot be interpreted as a single experience. For a chambermaid, maid, or cook, the third floor could mean rest within reach of the bell. For Bogue, it could mean belonging, privacy, and long-term trust, but still within the working world of Glenmont.
 
-##
 ### Companionship, Service, and Unequal Intimacy
 
 Lucy Bogue’s position in the Edison household can be better understood when compared with Lena McCarthy Doyle Phillips. Both women were long-term presences in the family’s domestic life. Both were trusted. Both moved through intimate spaces and relationships. Yet they did not occupy the same social position.
