@@ -7,20 +7,7 @@
     - [Beyond the House](/4)
     - [Rest and Respite](/5)
 
-# Rest and Respite
-
-WORKING NOTE TO REMOVE - Sections include:
-- Servants’ Rooms
-- Living Where You Work
-- Bathrooms, Cleanliness, and the Working Environment
-- Staff Mobility, Education, and Dependence
-- Lucy Bogue: Companion, Teacher, and Trusted Household Presence
-- Break Time
-- The Servants’ Dining Room
-- Were Edison’s Domestic Workers Paid Well?
-
-
-# Rest and Respite
+# Section 5 - Rest and Respite
 
 The third floor at Glenmont was where many live-in domestic workers slept, stored personal belongings, and found moments of privacy away from the formal rooms below. These rooms suggest that staff accommodations were clean, orderly, and properly furnished. They included beds, chairs, rugs, dressers, washstands, radiators, windows, and small personal or decorative objects.
 
