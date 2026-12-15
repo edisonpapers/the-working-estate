@@ -448,7 +448,7 @@ Laundry work also depended on smaller consumable goods that rarely survive in ho
 
 The Thor washer at Glenmont should be read alongside both older laundry routines and newer commercial products. Periodicals such as [*The Ladies’ Home Journal*](https://archive.org/details/sim_ladies-home-journal_1884-09_1_10/page/n7/mode/2up) circulated household advice and advertisements to middle-class women readers, while electrical trade publications such as [*Electrical World*](https://www.google.com/books/edition/Electrical_World/J0QIibVrgDAC?hl=en&gbpv=1&dq=Hurley+Machine+Co+Thor+Electric+Washer+and+Wringer&pg=PA1047&printsec=frontcover) and [*Electrical Record and Buyer’s Reference*](https://www.google.com/books/edition/Electrical_Record_and_Buyer_s_Reference/a4A2AQAAMAAJ?hl=en&gbpv=1&dq=Hurley+Machine+Co+Thor+Electric+Washer+and+Wringer&pg=PA183&printsec=frontcover) presented electric laundry equipment as part of a modernizing household economy.
 
-.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/laundry-yard-clothesline-posts.png right width=80%
+.ve-media default:http%3A//edison.rutgers.edu/images/exhibits/working-estate/laundry-yard-clothesline-posts.png right width=80%
 
 By 1896, an outdoor drying yard was first documented. Wet linens—bed sheets from the second floor, tablecloths from the dining room, bath towels, and undergarments—would have been carried outside for fresh-air drying. Outdoor work areas were similarly screened from public view. The laundry yard was positioned to the side of the house behind trees and plantings, reflecting broader late nineteenth-century expectations that domestic labor remain largely invisible despite being essential to the operation of the estate.
 
