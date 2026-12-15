@@ -352,6 +352,8 @@ Child care and personal service gave workers like Lena unusual access to the fam
 
 .ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/74af63a156734b07b2375dc7a4b5d616/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, 1955"
 
+Family photographs such as this one offer a glimpse of the domestic world that servants helped maintain. Although Lena does not appear here, the order and comfort of family life depended on the work of people who moved quietly through the household over many years. For trusted workers, familiarity developed gradually. They came to know the rhythms of the family and, in turn, were known personally by name, habit, and character.
+
 *About the image: Glenmont, interior, second floor, Family Living Room, living and sitting room, facing northwest and rear of house, 1955. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
 [Source: NPGallery, “Glenmont, interior, second floor, Family Living Room, living and sitting room, facing northwest and rear of house.”](https://npgallery.nps.gov/EDIS/AssetDetail/74af63a1-5673-4b07-b237-5dc7a4b5d616)
@@ -363,8 +365,6 @@ Private family rooms such as the living room remind us that intimacy work was no
 *About the image: Mina Edison and Charles Edison at Glenmont. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
 [Source: NPGallery, “Mina Edison and Charles Edison at Glenmont.”](https://npgallery.nps.gov/EDIS/AssetDetail/bbee552a-ac42-4f33-b0a4-408923c7872c)
-
-Family photographs such as this one offer a glimpse of the domestic world that servants helped maintain. Although Lena does not appear here, the order and comfort of family life depended on the work of people who moved quietly through the household over many years. For trusted workers, familiarity developed gradually. They came to know the rhythms of the family and, in turn, were known personally by name, habit, and character.
 
 #### Trust, Long Service, and Access to Private Space
 
