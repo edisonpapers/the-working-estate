@@ -25,7 +25,7 @@ The Glenmont estate, located near the intersection of Park Way and Honeysuckle A
 
 ##
 
-.ve-media default:https%3A//https://edison.rutgers.edu/images/exhibits/working-estate/west-orange-robinson-atlas-1890.png right width=80% caption="Atlas of Essex County, New Jersey, 1890."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/west-orange-robinson-atlas-1890.png right width=80% caption="Atlas of Essex County, New Jersey, 1890."
 
 The property included numerous outbuildings, a greenhouse, a small farm, the Gardener’s Cottage, the Potting Shed, the Garage, and extensive landscaped grounds. The Gardener’s Cottage was added in 1908, and construction on the Potting Shed began in 1906.
 
