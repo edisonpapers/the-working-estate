@@ -27,8 +27,7 @@ The gardener was often among the highest-paid estate employees. Some male staff 
 
 [Source: NPGallery, “A hayride for the children in front of Glenmont.”](https://npgallery.nps.gov/EDIS/AssetDetail/dfd8d77c-9e60-4b2a-9015-2f432ff65444)
 
-
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/48b78643802049ba860c50ef000f675d/proxyhires.jpg left width=80% caption="Thomas Edison reading on the lawn at Glenmont, June 30, 1917. 
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/48b78643802049ba860c50ef000f675d/proxyhires.jpg left width=80% caption="Thomas Edison reading on the lawn at Glenmont, June 30, 1917."
 
 *About the image: Thomas Edison seated outdoors reading on the lawn at Glenmont. The maintained grounds offered the Edison family spaces for rest, recreation, and privacy. Their appearance depended on the regular work of gardeners, groundskeepers, and other estate staff. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain.*
 
@@ -66,7 +65,7 @@ Sidney Scarth offers one example of the chauffeur as a skilled household employe
 
 ### Outdoor Staff and the Estate Landscape
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/6310cacd46774c6a8405d45a61460083/proxyhires.jpg right width=80% caption="Glenmont, exterior, rear, Henry Horsey [?] on lawn, July 1949.
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/6310cacd46774c6a8405d45a61460083/proxyhires.jpg right width=80% caption="Glenmont, exterior, rear, Henry Horsey [?] on lawn, July 1949."
 
 *About the image: Exterior rear view of Glenmont with a man, possibly Henry Horsey, standing on the lawn. Although this photograph dates from after Mina Edison’s death, it places a long-associated household worker within the outdoor setting of the estate. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."*
 
