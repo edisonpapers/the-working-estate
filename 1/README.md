@@ -8,13 +8,6 @@
 
 # Section 1 - Glenmont, the Working Estate
 
-TECH/WORKING NOTE TO REMOVE - Sections in outline not included in markdown:
-- Finding Working-Class Women in Historical Records
-- Coordinating the Working Household
-- A Household Labor Network
-
-------------------------------
-
 ## Glenmont as a Working Estate
 
 .ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/50cbb47432da45e392d9dcfee8ee37d4/proxymdres.jpg left width=80%  caption="Cultural Landscape Inventory: Glenmont Estate"
