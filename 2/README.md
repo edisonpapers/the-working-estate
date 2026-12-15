@@ -340,15 +340,15 @@ Child care and personal service gave workers like Lena unusual access to the fam
 
 #### Transcription
 
-I have been enjoying myself cleaning out the drawers where Lena deposits things taken from my pockets. I came across the living pictures enclosed which Sister June Marvin will enjoy if she can see the point.
+> I have been enjoying myself cleaning out the drawers where Lena deposits things taken from my pockets. I came across the living pictures enclosed which Sister June Marvin will enjoy if she can see the point.
 
-Well darling I must close.
+> Well darling I must close.
 
-With love andesiam in distissimo
+> With love andesiam in distissimo
 
-Loving you  
-Your lover  
-TAE
+> Loving you  
+> Your lover  
+> TAE
 
 .ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/74af63a156734b07b2375dc7a4b5d616/proxyhires.jpg width=80% right caption="Glenmont, interior, second floor, 1955"
 
