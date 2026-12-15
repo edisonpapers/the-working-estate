@@ -135,7 +135,7 @@ Bogue was often addressed with the respectability of “Miss Bogue” and appear
 
 Lena, by contrast, remained marked by the language of service even after decades of loyalty. In a 1927 letter to Theodore and Ann Edison, Mina described Lena as a “faithful, loyal girl” who “really cares for us.” The affection is clear, but so is the hierarchy. Mina recognized Lena’s loneliness, aging, and devotion, yet still referred to her as a “girl,” a term commonly used for women servants regardless of age.
 
-<iframe src="https://edisondigital.rutgers.edu/uv.html#?manifest=https://edisondigital.rutgers.edu/iiif/2/X456CA/manifest&c=0&m=0&cv=0&config=&locales=en-GB:English (GB),cy-GB:Cymraeg,fr-FR:Français (FR),pl-PL:Polski,sv-SE:Svenska&xywh=-521,-105,1716,1130&r=0" width="560" height="420" allowfullscreen frameborder="0" title="[X456CA], Letter from Mina Miller (Mrs Thomas A.) Edison to Theodore Miller Edison and Ann Osterhout Edison, August 1927"></iframe>
+.ve-media https://edisondigital.rutgers.edu/iiif/X456CA width=80% left
 
 *Mina Miller Edison to Theodore Miller Edison and Ann Osterhout Edison, August 1927. Thomas A. Edison Papers Digital Edition, Rutgers University. Document ID: X456CA. Mina describes Lena as a “faithful, loyal girl” and notes that she had come upstairs to help with dinner.*
 
@@ -168,7 +168,7 @@ In 1907, the architectural firm Allen & Collens proposed major alterations that 
 
 ### Reporting on the Household
 
-<iframe src="https://edisondigital.rutgers.edu/uv.html#?manifest=https://edisondigital.rutgers.edu/iiif/2/X018A1AE1/manifest&c=0&m=0&cv=0&config=&locales=en-GB:English (GB),cy-GB:Cymraeg,fr-FR:Français (FR),pl-PL:Polski,sv-SE:Svenska&xywh=-434,-210,1567,1524&r=0" width="560" height="420" allowfullscreen frameborder="0" title="[X018A1AE1], Letter from Ann Osterhout (Mrs Theodore M.) Edison to Mina Miller (Mrs Thomas A.) Edison, March 13th, 1927"></iframe>
+.ve-media https://edisondigital.rutgers.edu/iiif/X018A1AE1 width=80% right
 
 *Ann Osterhout Edison to Mina Miller Edison, March 13, 1927. Thomas A. Edison Papers Digital Edition, Rutgers University. Document ID: X018A1AE1. Written while Mina was away from Glenmont, this letter belongs to a larger pattern of family members reporting on the household, staff, and domestic routines during Mina’s absences.*
 
