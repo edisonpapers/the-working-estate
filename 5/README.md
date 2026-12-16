@@ -150,7 +150,7 @@ The contrast between Bogue and Lena reveals hierarchy within intimacy. Long serv
 
 ## Break Time
 
-.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Second-floor plan of Glenmont, 1963."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Second-floor plan of Glenmont, 1963."
 
 *About the image: Color-coded floor plan of Glenmont showing family rooms, service spaces, bathrooms, halls, and stair circulation." Room labels added by Melissa Benbow Flowers, 2026. Rooms color coded by Michael Faist, 2026. From Barbara A. Yocum, The House at Glenmont: Historic Structure Report, Edison National Historic Site, West Orange, New Jersey, Volume I (Lowell, MA: National Park Service, U.S. Department of the Interior, 1998), 484.*
 
