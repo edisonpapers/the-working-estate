@@ -207,5 +207,3 @@ Domestic labor was often designed to vanish. Beds were smoothed, fires laid, mea
 Still, the archive remains uneven. Census records, vouchers, scattered letters, photographs, and newspaper clippings offer glimpses, but not fullness. We can sometimes know where people worked, what they were paid, and how long they stayed. We rarely know what they hoped for, what they endured, or how they understood their own labor.
 
 To map their work across the house is not to complete their stories. It is to acknowledge that those stories existed—and that Glenmont’s history rests upon lives still only partially seen.
-
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/dfd8d77c9e604b2a90152f432ff65444 width=80% right caption="A hayride for the children in front of Glenmont, 1897."
