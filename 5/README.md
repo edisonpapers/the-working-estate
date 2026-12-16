@@ -208,4 +208,4 @@ Still, the archive remains uneven. Census records, vouchers, scattered letters, 
 
 To map their work across the house is not to complete their stories. It is to acknowledge that those stories existed—and that Glenmont’s history rests upon lives still only partially seen.
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/dfd8d77c9e604b2a90152f432ff65444/proxyhires.jpg width=80% right caption="A hayride for the children in front of Glenmont, 1897."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/dfd8d77c9e604b2a90152f432ff65444 width=80% right caption="A hayride for the children in front of Glenmont, 1897."
