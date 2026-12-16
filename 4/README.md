@@ -10,7 +10,7 @@
 
 ## Staff Organization and Work Beyond Glenmont
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/dfd8d77c9e604b2a90152f432ff65444/proxyhires.jpg width=80% right caption="A hayride for the children in front of Glenmont, 1897."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/dfd8d77c9e604b2a90152f432ff65444 width=80% right caption="A hayride for the children in front of Glenmont, 1897."
 
 Male employees usually worked outside the main domestic interior and were generally listed separately on payroll records under categories such as “greenhouse” and “stable.” These workers included gardeners, chauffeurs, watchmen, coachmen, and greenhouse employees. Their labor helped maintain the parts of Glenmont that extended beyond the rooms of the house: lawns, roads, gardens, stables, garages, greenhouses, outbuildings, and vehicles. Contemporary horticultural publications, such as this [period gardening volume in the Biodiversity Heritage Library](https://www.biodiversitylibrary.org/item/132781#page/6/mode/1up), help contextualize the specialized knowledge associated with greenhouse and landscape work.
 
