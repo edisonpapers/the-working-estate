@@ -38,7 +38,7 @@ Together, Doyle and Atkinson show how gardening at Glenmont was both practical a
 
 ### Chauffeurs, Automobiles, and the Garage
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/a1eed6aa5cbf4ebba3ecf2a3f3cd0412/proxyhires.jpg right width=80% caption="Glenmont garage, man seated in automobile at entrance, date unknown."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/a1eed6aa5cbf4ebba3ecf2a3f3cd0412 right width=80% caption="Glenmont garage, man seated in automobile at entrance, date unknown."
 
 The chauffeur’s work connected Glenmont to the world beyond Llewellyn Park. As automobiles became part of elite household life, transportation labor shifted from the stable and coachman to the garage and chauffeur. Chauffeurs did more than drive. They maintained cars, prepared vehicles for trips, managed timing, handled mechanical problems, and helped coordinate family movement between Glenmont, the West Orange laboratory, train stations, social visits, and seasonal travel.
 
@@ -48,7 +48,7 @@ At Glenmont, chauffeur work also had a residential dimension. Some automobile-re
 
 [Source: NPGallery, “Glenmont, garage, man seated in automobile at entrance.”](https://npgallery.nps.gov/EDIS/AssetDetail/a1eed6aa-5cbf-4ebb-a3ec-f2a3f3cd0412)
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/cea12c714aab42fa960fd55e3256d19f/proxyhires.jpg left width=80% caption="Thomas Edison, Mina Edison, John Eyre Sloane, and Madeleine Edison Sloane."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/cea12c714aab42fa960fd55e3256d19f left width=80% caption="Thomas Edison, Mina Edison, John Eyre Sloane, and Madeleine Edison Sloane."
 
 Sidney Scarth offers one example of the chauffeur as a skilled household employee. Born in England, Scarth came to the United States as a child and worked as an auto mechanic before entering Edison service. By 1940, he was listed as Mina Edison’s chauffeur, working a full year and earning more than the butler and maid recorded in the same census. His position shows the growing importance of automobile labor within an elite household. The car was not simply a convenience; it required technical knowledge, regular maintenance, and a trusted worker who could manage both machines and family mobility.
 
@@ -58,7 +58,7 @@ Sidney Scarth offers one example of the chauffeur as a skilled household employe
 
 ### Outdoor Staff and the Estate Landscape
 
-.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/6310cacd46774c6a8405d45a61460083/proxyhires.jpg right width=80% caption="Glenmont, exterior, rear, Henry Horsey [?] on lawn, July 1949."
+.ve-media default:https%3A//npgallery.nps.gov/EDIS/GetAsset/6310cacd46774c6a8405d45a61460083 right width=80% caption="Glenmont, exterior, rear, Henry Horsey [?] on lawn, July 1949."
 
 *About the image: Exterior rear view of Glenmont with a man, possibly Henry Horsey, standing on the lawn. Although this photograph dates from after Mina Edison’s death, it places a long-associated household worker within the outdoor setting of the estate. Thomas Edison NHP Historical Photograph Collection, Thomas Edison National Historical Park, West Orange, New Jersey. Image credit: U.S. National Park Service. Public domain."*
 
