@@ -76,7 +76,7 @@ Domestic workers generally occupied spaces intentionally separated from the form
 
 ### Kitchen Duty: Cooks, Maids, and Butlers 
 
-.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/kitchen-refrigerator-room-glenmont.png width=80% right caption="Rooms 107 and 107a, Kitchen and Refrigerator Room"
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/kitchen-refrigerator-room-glenmont.png width=80% right caption="Rooms 107 and 107a, Kitchen and Refrigerator Room."
 
 In 1900, Mary Flaherty appears in the federal census as the Edison household cook. Twenty-nine years old, Irish-born, single, and literate, she had been in the United States for seventeen years but was not naturalized. She reported working all twelve months of the year. Her labor would have included managing coal or wood-fired ranges, preparing multi-course meals, overseeing ingredient storage, and coordinating with the waitress for service timing. As Lucy Maynard Salmon noted in her early twentieth-century study of domestic service, a competent cook was expected not merely to follow recipes but to exercise judgment: to understand marketing and provisioning, calculate quantities for varying numbers of diners, manage fuel economy, supervise kitchen cleanliness, direct subordinate help, and maintain composure under time pressure. The cook’s authority in the kitchen was practical and immediate; meals could not be delayed. 
 
@@ -202,7 +202,11 @@ MOTHER
 
 ## Maintaining the Second Floor
 
-.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-plan-color-coded.png left width=80% caption="Figure 117. Second-floor plan of Glenmont, 1963."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-plan-color-coded.png width=80% left caption="Figure 117. Second-floor plan of Glenmont, 1963."
+
+.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% right caption="Second-floor plan of Glenmont, 1963."
+
+
 
 If the first floor of Glenmont functioned as a stage for hospitality, business, and public identity, the second floor operated as a carefully guarded interior. By the early twentieth century, the Edison family lived under the weight of international fame. Visitors arrived regularly—industrialists, politicians, reporters, and admirers of Thomas Edison’s inventions. Yet above the formal reception rooms lay spaces intended for retreat: bedrooms, family sitting rooms, and circulation halls that mediated intimacy. Privacy here was not simply architectural; it was managed through labor.
 
