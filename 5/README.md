@@ -156,7 +156,7 @@ The contrast between Bogue and Lena reveals hierarchy within intimacy. Long serv
 
 ### The Servants’ Dining Room
 
-.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/servants-dining-room-drawing-glenmont.png width=80% right caption="Room 105, Servants’ Dining Room."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/servants-dining-room-drawing-glenmont.png width=80% right caption="Room 105, Servants’ Dining Room."
 
 The dining room for domestic workers had many names over the six decades that Mina Edison managed the home. It was called the “Servants’ Hall” by *American Architect and Building News* in 1881. In an 1886 inventory, it was described as the “Servants’ Dining Room,” and painting estimates from 1905–1907 continued to use that name. From the early 1900s through 1931, appraisals shifted to “Help’s Dining Room,” “Helps’ Dining Room,” and finally “Service Dining Room.” These changing names suggest how language and social perceptions of service labor evolved over time, especially during transitions in household management and ownership.
 
