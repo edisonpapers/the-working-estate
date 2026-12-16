@@ -202,7 +202,7 @@ MOTHER
 
 ## Maintaining the Second Floor
 
-.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-plan-color-coded.png width=80% left caption="Figure 117. Second-floor plan of Glenmont, 1963."
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Figure 117. Second-floor plan of Glenmont, 1963."
 
 .ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% right caption="Second-floor plan of Glenmont, 1963."
 
