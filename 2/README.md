@@ -202,11 +202,7 @@ MOTHER
 
 ## Maintaining the Second Floor
 
-.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% left caption="Figure 117. Second-floor plan of Glenmont, 1963."
-
-.ve-media default:https%3A//edison.digital.edu/images/exhibits/working-estate/second-floor-service-plan.png width=80% right caption="Second-floor plan of Glenmont, 1963."
-
-
+.ve-media default:https%3A//edison.rutgers.edu/images/exhibits/working-estate/second-floor-plan-color-coded.png width=80% left caption="Figure 117. Second-floor plan of Glenmont, 1963."
 
 If the first floor of Glenmont functioned as a stage for hospitality, business, and public identity, the second floor operated as a carefully guarded interior. By the early twentieth century, the Edison family lived under the weight of international fame. Visitors arrived regularly—industrialists, politicians, reporters, and admirers of Thomas Edison’s inventions. Yet above the formal reception rooms lay spaces intended for retreat: bedrooms, family sitting rooms, and circulation halls that mediated intimacy. Privacy here was not simply architectural; it was managed through labor.
 
